@@ -93,7 +93,7 @@
       "permanent": true
     }
   ],
-  "buildCommand": "node kakao-build.mjs",
+  "buildCommand": "node seo-geo-release.mjs",
   "outputDirectory": ".public-release",
   "headers": [
     {
