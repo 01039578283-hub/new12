@@ -59,7 +59,10 @@ function subjectPass(s,name,c){
   '<p>'+a('/상담문의/','학습 상담에 가져갈 자료 정리')+'</p>');
  // All old fragment destinations survive; only the redundant menu entries are merged.
  const patch=groups.map((n,i)=>({start:n.start,end:n.end,value:i===0?first:i===3?location:i===5?next:''}));
- const toc=nodes.find(n=>n.tag==='details'&&n.attrs.class?.split(/\s+/).includes('mi-toc'));
+ const tocCandidates=nodes.filter(n=>(n.tag==='details'&&n.attrs.class?.split(/\s+/).includes('mi-toc'))||(n.tag==='nav'&&n.attrs.class?.split(/\s+/).includes('subject-page-toc')));
+ const tocs=tocCandidates.filter(n=>!tocCandidates.some(parent=>parent!==n&&ancestor(n,parent)));
+ if(tocs.length!==1)throw Error('Unexpected subject contents structure '+name);
+ const toc=tocs[0];
  if(toc){
   const labels={'subject-section-01':grade+' '+subject+' 공부 상태 확인','subject-section-04':'방문과 학교 자료 준비','subject-section-06':'상담 답변과 다음 공부'};
   const links=nodes.filter(n=>n.tag==='a'&&ancestor(n,toc));

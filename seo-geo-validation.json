@@ -1,7 +1,7 @@
 {
   "date": "2026-10-21",
   "baselineCommit": "67a0e848c48c16a368a30b97d6bad9f360faa27b",
-  "reviewSHA256": "260bba5f3fc19a5fee76566c79923a079edfec6d3ae2216cb6f583997c1b0670",
+  "reviewSHA256": "94356b1b3ba9b1611d58f200606c8b9a7a47ac712d387b8ea2a9703bb42a3b34",
   "fullSite": {
     "label": "verified",
     "pages": 12133,
@@ -31,14 +31,14 @@
     "imageTags": 48837,
     "withinPageRepeatedParagraphPages": 83,
     "normalizedExactGroups": 0,
-    "elapsedSeconds": 146.61
+    "elapsedSeconds": 138.62
   },
   "preservation": {
     "changedPages": 5188,
     "unchangedPages": 6945,
     "preservedPageURLs": 12133,
     "protectedImageTags": 48837,
-    "htmlBytesSaved": 9220428,
+    "htmlBytesSaved": 13050540,
     "faqAnswersChecked": 25940,
     "errors": [],
     "rss": {
@@ -76,5 +76,25 @@
     "currentRestrictedURLRecheck": "8 legacy URLs redirect to a canonical URL that returns 200; 2 neighborhood URLs directly return 200; 1 trailing-slash redirect is intentional.",
     "rssRegistered": true,
     "indexOrRankOrAICitationImprovementConfirmed": false
+  },
+  "tocCorrection": {
+    "previousCommit": "d675285c9a8aa5cbeaf1168c5895590a62181db0",
+    "pages": 4452,
+    "allReviewedContentsMenusChecked": 5188,
+    "localUI": {
+      "pc": {
+        "width": 1280,
+        "scrollWidth": 1265,
+        "tocLinks": 8,
+        "hash": "#subject-section-04"
+      },
+      "mobile": {
+        "hash": "#subject-section-06",
+        "scrollWidth": 375,
+        "tableRows": 3,
+        "tocLinks": 8,
+        "width": 390
+      }
+    }
   }
 }
