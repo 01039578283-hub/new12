@@ -30,7 +30,9 @@ jobs:
       - name: Build public site
         run: node seo-geo-release.mjs
       - name: Prepare and verify Pages release
-        run: python3 .github/cloudflare-pages/prepare-release.py "$PUBLIC_HOST" "$PAGES_PROJECT"
+        run: |
+          python3 .github/cloudflare-pages/test_study_routes.py
+          python3 .github/cloudflare-pages/prepare-release.py "$PUBLIC_HOST" "$PAGES_PROJECT"
       - name: Deploy production
         env:
           CLOUDFLARE_ACCOUNT_ID: de8f1e13a5ca59a2e87d8f1ee0dc532a
@@ -53,7 +55,7 @@ jobs:
             if curl --fail --silent --show-error --max-time 12 \
               -H "Accept-Encoding: identity" \
               "https://$PUBLIC_HOST/" -o "$live" &&
-              cmp -s .public-release/index.html "$live"; then
+              python3 .github/cloudflare-pages/verify_html.py .public-release/index.html "$live"; then
               echo "The operating domain is serving this build."
               exit 0
             fi

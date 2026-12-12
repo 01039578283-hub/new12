@@ -1,0 +1,102 @@
+{
+  "host": "xn--ru4bz7e9zf0zk.com",
+  "date": "2026-12-12",
+  "targets": [
+    "/과목별학원/고1수학학원/갈매동/",
+    "/과목별학원/고1수학학원/구미동/"
+  ],
+  "pages": [
+    {
+      "file": "index.html",
+      "url": "https://xn--ru4bz7e9zf0zk.com/",
+      "operations": [
+        {
+          "kind": "append_section",
+          "sectionId": "center-path",
+          "html": "<div id=\"home-study-next\"><h3>고1 수학, 공부 점검과 지점 안내를 함께</h3><p>최근 답안에서 막힌 단계를 정리하고, 동네별 안내에서 상담할 지점의 수강 조건과 위치를 확인해 보세요.</p><div class=\"hd-local-paths\"><article class=\"cd-card\"><h4>갈매동 · 갈매점</h4><p>문제의 조건을 식이나 그림으로 옮겨 보고, 풀이를 설명하다 막힌 부분과 상담할 질문을 정리하세요.</p><a class=\"cd-button cd-secondary\" href=\"/%EA%B3%BC%EB%AA%A9%EB%B3%84%ED%95%99%EC%9B%90/%EA%B3%A01%EC%88%98%ED%95%99%ED%95%99%EC%9B%90/%EA%B0%88%EB%A7%A4%EB%8F%99/\">갈매동 고1 수학 학습·상담 안내</a></article><article class=\"cd-card\"><h4>구미동 · 미금점</h4><p>최근 오답에서 다시 확인할 단계를 고르고, 학교 자료와 방문 전 준비할 내용을 함께 살펴보세요.</p><a class=\"cd-button cd-secondary\" href=\"/%EA%B3%BC%EB%AA%A9%EB%B3%84%ED%95%99%EC%9B%90/%EA%B3%A01%EC%88%98%ED%95%99%ED%95%99%EC%9B%90/%EA%B5%AC%EB%AF%B8%EB%8F%99/\">구미동 고1 수학 학습·상담 안내</a></article></div></div>"
+        }
+      ],
+      "before": "8afd6fc36f359d1efeda237af8ea17fb373fb2b859f50a89751ed61172e78617",
+      "after": "a87a1a02f8b8218b77bf2b57fe0602ea4a1e75f1ecc4d0eea5c770b1311df96a"
+    },
+    {
+      "file": "지점안내/index.html",
+      "url": "https://xn--ru4bz7e9zf0zk.com/%EC%A7%80%EC%A0%90%EC%95%88%EB%82%B4/",
+      "operations": [
+        {
+          "kind": "append_section",
+          "sectionId": "learning-route",
+          "html": "<div id=\"directory-study-next\"><h3>고1 수학 상담 전에 살펴볼 동네별 안내</h3><p>학습 글에서 학교 자료와 오답을 점검할 과제를 읽고, 안내된 실제 지점의 수강 조건과 연결해 보세요.</p><div class=\"cd-actions\"><a class=\"cd-button cd-secondary\" href=\"/%EA%B3%BC%EB%AA%A9%EB%B3%84%ED%95%99%EC%9B%90/%EA%B3%A01%EC%88%98%ED%95%99%ED%95%99%EC%9B%90/%EA%B0%88%EB%A7%A4%EB%8F%99/\">갈매동 공부 점검·갈매점 안내</a><a class=\"cd-button cd-secondary\" href=\"/%EA%B3%BC%EB%AA%A9%EB%B3%84%ED%95%99%EC%9B%90/%EA%B3%A01%EC%88%98%ED%95%99%ED%95%99%EC%9B%90/%EA%B5%AC%EB%AF%B8%EB%8F%99/\">구미동 공부 점검·미금점 안내</a></div></div>"
+        }
+      ],
+      "before": "8350b915be11d128ac1f67ca4b19adb0179ef87901fc40ec66299e69c8120a72",
+      "after": "d75317bc8bc443c5e2bd1812e5d2c5c15bee9135711aaf835c02ea7297961706"
+    },
+    {
+      "file": "과목별학원/index.html",
+      "url": "https://xn--ru4bz7e9zf0zk.com/%EA%B3%BC%EB%AA%A9%EB%B3%84%ED%95%99%EC%9B%90/",
+      "operations": [
+        {
+          "kind": "append_section",
+          "sectionId": "hub-directory",
+          "html": "<div id=\"subject-study-next\"><h3>고1 수학, 지역별로 무엇을 확인할까요?</h3><p>현재 단원에서 해 볼 확인 과제와 상담 전 기록을 동네별로 살펴보세요. 각 글에서 실제 지점의 위치와 수강 조건도 이어서 확인할 수 있습니다.</p><div class=\"cd-actions\"><a class=\"cd-button cd-secondary\" href=\"/%EA%B3%BC%EB%AA%A9%EB%B3%84%ED%95%99%EC%9B%90/%EA%B3%A01%EC%88%98%ED%95%99%ED%95%99%EC%9B%90/%EA%B0%88%EB%A7%A4%EB%8F%99/\">갈매동 고1 수학 공부·상담 준비</a><a class=\"cd-button cd-secondary\" href=\"/%EA%B3%BC%EB%AA%A9%EB%B3%84%ED%95%99%EC%9B%90/%EA%B3%A01%EC%88%98%ED%95%99%ED%95%99%EC%9B%90/%EA%B5%AC%EB%AF%B8%EB%8F%99/\">구미동 고1 수학 공부·상담 준비</a></div></div>"
+        }
+      ],
+      "before": "64865f318334fa55ee5d4d78421ac291d7acab1b06092f6db6b4441193c2625d",
+      "after": "c6d74bf0d869b63bcf4c724d2e46aa257a15a12cc8efd7b8f63f2a7ae6e52aee"
+    },
+    {
+      "file": "과목별학원/고1수학학원/index.html",
+      "url": "https://xn--ru4bz7e9zf0zk.com/%EA%B3%BC%EB%AA%A9%EB%B3%84%ED%95%99%EC%9B%90/%EA%B3%A01%EC%88%98%ED%95%99%ED%95%99%EC%9B%90/",
+      "operations": [
+        {
+          "kind": "anchor_label",
+          "href": "/%EA%B3%BC%EB%AA%A9%EB%B3%84%ED%95%99%EC%9B%90/%EA%B3%A01%EC%88%98%ED%95%99%ED%95%99%EC%9B%90/%EA%B0%88%EB%A7%A4%EB%8F%99/",
+          "html": "<strong>갈매동</strong><small>학습 점검·상담 준비</small>"
+        },
+        {
+          "kind": "anchor_label",
+          "href": "/%EA%B3%BC%EB%AA%A9%EB%B3%84%ED%95%99%EC%9B%90/%EA%B3%A01%EC%88%98%ED%95%99%ED%95%99%EC%9B%90/%EA%B5%AC%EB%AF%B8%EB%8F%99/",
+          "html": "<strong>구미동</strong><small>학습 점검·상담 준비</small>"
+        }
+      ],
+      "before": "2c917dc845b9dfddc41d41a42f324c608067f71237235a382edc65d1b2a1f627",
+      "after": "3e9aa3011e596920f28abd3e867afc6b22ea097ad87dbe7f6acd6bc4c4e94cf7"
+    },
+    {
+      "file": "지점안내/경기/갈매점/index.html",
+      "url": "https://xn--ru4bz7e9zf0zk.com/%EC%A7%80%EC%A0%90%EC%95%88%EB%82%B4/%EA%B2%BD%EA%B8%B0/%EA%B0%88%EB%A7%A4%EC%A0%90/",
+      "operations": [
+        {
+          "kind": "append_section",
+          "sectionId": "study-resources",
+          "html": "<div id=\"local-study-next\"><h3>고1 수학 상담 전 확인할 학습 자료</h3><p>최근 수학 답안에서 혼자 설명할 수 있는 단계와 질문할 부분을 나누고, 갈매동 안내에서 상담에 가져갈 자료를 정리해 보세요.</p><div class=\"cu-actions\"><a class=\"cu-button cu-light\" href=\"/%EA%B3%BC%EB%AA%A9%EB%B3%84%ED%95%99%EC%9B%90/%EA%B3%A01%EC%88%98%ED%95%99%ED%95%99%EC%9B%90/%EA%B0%88%EB%A7%A4%EB%8F%99/\">갈매동 고1 수학 학습점검·상담 준비</a></div></div>"
+        }
+      ],
+      "before": "26348c5af106d10dc11bd742a97c46b0616683f512e777faa5ab4ec073c2fe7b",
+      "after": "4a1b9195775a314f0a54b385dcfd743d5a27cdbc90d33109b10959d38c481a90"
+    },
+    {
+      "file": "지점안내/경기/미금점/index.html",
+      "url": "https://xn--ru4bz7e9zf0zk.com/%EC%A7%80%EC%A0%90%EC%95%88%EB%82%B4/%EA%B2%BD%EA%B8%B0/%EB%AF%B8%EA%B8%88%EC%A0%90/",
+      "operations": [
+        {
+          "kind": "append_section",
+          "sectionId": "study-resources",
+          "html": "<div id=\"local-study-next\"><h3>고1 수학 상담 전 확인할 학습 자료</h3><p>최근 수학 답안에서 혼자 설명할 수 있는 단계와 질문할 부분을 나누고, 구미동 안내에서 상담에 가져갈 자료를 정리해 보세요.</p><div class=\"cu-actions\"><a class=\"cu-button cu-light\" href=\"/%EA%B3%BC%EB%AA%A9%EB%B3%84%ED%95%99%EC%9B%90/%EA%B3%A01%EC%88%98%ED%95%99%ED%95%99%EC%9B%90/%EA%B5%AC%EB%AF%B8%EB%8F%99/\">구미동 고1 수학 학습점검·상담 준비</a></div></div>"
+        }
+      ],
+      "before": "f8229aef086fef9a2d5475d9090d13e920210624ce670e478cacff1b5aceaf75",
+      "after": "9fd56d5c053120cb6002e482a46db11bb361aabd2be8424566f311feb1dc9744"
+    }
+  ],
+  "sitemap": {
+    "before": "f90dd0b64d104a05009d9ad6fffd3d445cd0d7b86303a908f89d9ae3829609de",
+    "after": "5ecda78632af7d023566e5dd85bdf3e4eb41d5098a7c5d27c5826a1c105c10e9"
+  },
+  "favicon": {
+    "imageSHA256": "d358cd9b31933f5dfd8d82d1da7e9a6479cc7530068882bf2f50769bcdf57c02",
+    "redirectsBefore": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "redirectsAfter": "6dfb8ad3db7d3dd2c1e6bd8ffe0ac19c9fe955dc75aa310d6ac2f20691ff34d9"
+  }
+}

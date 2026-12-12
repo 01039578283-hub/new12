@@ -3,6 +3,7 @@ from pathlib import Path, PurePosixPath
 import re
 import sys
 from urllib.parse import quote, unquote, urlsplit
+from study_routes import apply_study_routes
 
 def literal(value):
     value = re.sub(r"\\([()+.])", r"\1", value)
@@ -269,10 +270,11 @@ def main():
     controls, urls = prepare(config, output, host, project)
     for name, content in controls.items():
         (output / name).write_text(content, encoding="utf-8", newline="\n")
+    apply_school_guidance(output, host)
+    apply_study_routes(output, host)
     assets = [file for file in output.rglob("*") if file.is_file()]
     if len(assets) > 20_000 or any(file.stat().st_size > 25 * 1024 * 1024 for file in assets):
         raise ValueError("The release exceeds the Cloudflare Pages Free size limits.")
-    apply_school_guidance(output, host)
     print(f"Verified {urls:,} sitemap URLs and {len(assets):,} release files.")
 
 
