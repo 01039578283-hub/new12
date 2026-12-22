@@ -272,6 +272,8 @@ def main():
         (output / name).write_text(content, encoding="utf-8", newline="\n")
     apply_school_guidance(output, host)
     apply_study_routes(output, host)
+    from practice import publish
+    publish(output, host)
     assets = [file for file in output.rglob("*") if file.is_file()]
     if len(assets) > 20_000 or any(file.stat().st_size > 25 * 1024 * 1024 for file in assets):
         raise ValueError("The release exceeds the Cloudflare Pages Free size limits.")
