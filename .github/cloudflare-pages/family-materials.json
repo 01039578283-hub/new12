@@ -1,0 +1,233 @@
+{
+ "site": 12,
+ "updated": "2026-12-29",
+ "headline": "어느 학년부터 복습할지 정하기",
+ "action": "영어·수학 연습 문제",
+ "address": {
+  "관평점": {
+   "street": "대전 유성구 관평2로 46 밸리타운 501",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/408"
+  },
+  "광장점": {
+   "street": "서울 광진구 광나루로 584 동서울빌딩 5",
+   "unit": "층",
+   "source": "https://www.wawacenter.com/center/344"
+  },
+  "금릉점": {
+   "street": "경기 파주시 금빛로 24-27 제일메디컬 502",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/369"
+  },
+  "논현점": {
+   "street": "인천 남동구 청능대로 559 2",
+   "unit": "층",
+   "source": "https://www.wawacenter.com/center/362"
+  },
+  "단구점": {
+   "street": "강원특별자치도 원주시 서원대로 406 리더스빌딩 402",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/284"
+  },
+  "당산점": {
+   "street": "서울 영등포구 당산로44길 3 삼성타운 504",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/375"
+  },
+  "도안점": {
+   "street": "대전 서구 동서대로 692 에프엠프라임 1차 501",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/414"
+  },
+  "동래점": {
+   "street": "부산광역시 동래구 온천동 충렬대로 129-1 한야빌딩 3",
+   "unit": "층",
+   "source": "https://www.wawacenter.com/center/326"
+  },
+  "목동점": {
+   "street": "서울 양천구 목동동로8길 23 메리트윈 3층 305",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/300"
+  },
+  "미사점": {
+   "street": "경기 하남시 미사강변대로 212 미사센트럴프라자 309",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/387"
+  },
+  "복대점": {
+   "street": "충북 청주시 흥덕구 진재로 37 3",
+   "unit": "층",
+   "source": "https://www.wawacenter.com/center/410"
+  },
+  "복산점": {
+   "street": "울산 중구 번영로 461 B2동 7",
+   "unit": "층",
+   "source": "https://www.wawacenter.com/center/379"
+  },
+  "사우점": {
+   "street": "경기 김포시 사우중로 77 삼정사이버프라자 304",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/386"
+  },
+  "송도점": {
+   "street": "인천 연수구 해돋이로 165 차오름프라자 302",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/363"
+  },
+  "송촌점": {
+   "street": "대전 대덕구 동춘당로94번길 11-7 4층 402",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/357"
+  },
+  "수완점": {
+   "street": "광주 광산구 임방울대로 310 아이비타워 406",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/339"
+  },
+  "신방화점": {
+   "street": "서울 강서구 방화대로 294 마곡더블유타워 505",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/396"
+  },
+  "신창점": {
+   "street": "광주 광산구 신창로 129 상민빌딩 302",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/370"
+  },
+  "오산대역점": {
+   "street": "경기 오산시 내삼미로 85 우정프라자 2",
+   "unit": "층",
+   "source": "https://www.wawacenter.com/center/403"
+  },
+  "옥계점": {
+   "street": "경북 구미시 산호대로31길 16 2",
+   "unit": "층",
+   "source": "https://www.wawacenter.com/center/378"
+  },
+  "원주시청점": {
+   "street": "강원특별자치도 원주시 시청로 22 2층 201",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/352"
+  },
+  "인천삼산점": {
+   "street": "인천 부평구 체육관로 32 하이존빌딩 8층 802",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/398"
+  },
+  "종암점": {
+   "street": "서울 성북구 종암로27길 13 도원프라자 501",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/374"
+  },
+  "지족점": {
+   "street": "대전 유성구 지족동 910-7번지 401",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/44"
+  },
+  "청라점": {
+   "street": "인천 서해구 중봉대로 588 청라센트럴프라자 609",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/371"
+  },
+  "침산점": {
+   "street": "대구 북구 침산남로 140 엠비프라자 901",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/366"
+  },
+  "탄현점": {
+   "street": "경기 고양시 일산서구 산현로17번길 23 은행프라자 4",
+   "unit": "층",
+   "source": "https://www.wawacenter.com/center/395"
+  },
+  "태평점": {
+   "street": "대전 중구 태평로 15 버드내마을아파트 상가 308",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/358"
+  },
+  "풍동점": {
+   "street": "경기 고양시 일산동구 숲속마을로 44 미래타워 6",
+   "unit": "층",
+   "source": "https://www.wawacenter.com/center/359"
+  },
+  "화명점": {
+   "street": "부산 북구 금곡대로285번길 19 리버사이드빌딩 504",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/430"
+  },
+  "교하점": {
+   "street": "경기 파주시 청석로 272 센타프라자1 제8층 제803",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/499"
+  },
+  "금천점": {
+   "street": "서울 금천구 금하로 763 벽산아파트 제중심상가동 3층 306-2,307,308",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/365"
+  },
+  "대구장기점": {
+   "street": "대구 달서구 장기로 252 장기협성휴포레 2층 209,210",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/407"
+  },
+  "반석점": {
+   "street": "대전 유성구 지족로 282 코오롱타워2 303,304",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/376"
+  },
+  "옥길점": {
+   "street": "경기 부천시 소사구 옥길로 116 퀸즈파크 A동 7층 718호~719",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/413"
+  },
+  "후곡점": {
+   "street": "경기 고양시 일산서구 일산로 511 태성상가 2층 201,202",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/409"
+  },
+  "후평점": {
+   "street": "강원특별자치도 춘천시 춘천로 316 춘천더샵아파트상가2동 304.305",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/368"
+  }
+ },
+ "suffix": {
+  "보습학원/": "보습",
+  "소수정예학원/": "소수정예",
+  "전문학원/": "전문"
+ },
+ "practice": {
+  "보습": [
+   "어디서부터 다시 풀까요?",
+   "분모가 다른 분수를 더하다 막혔다면 1/2을 4분의 몇으로 쓸 수 있는지 먼저 물어보세요. 2/4를 쓰면 1/4을 더해 보고, 어렵다면 종이를 접어 크기를 비교해 보세요."
+  ],
+  "소수정예": [
+   "질문할 때 필요한 도움",
+   "아이가 ‘이해가 안 돼요’라고 하면 마지막으로 혼자 적은 줄을 짚게 해 보세요. 상담할 때는 그 줄을 보여 주고 질문한 뒤 다시 풀 기회가 어떻게 주어지는지 물어보세요."
+  ],
+  "전문": [
+   "설명을 들은 뒤 확인할 점",
+   "어제 본 예제에서 숫자 하나를 바꿔 보세요. 답이 바뀌어도 같은 방법을 써도 되는지, 첫 줄을 쓰기 전에 아이가 이유를 말해 보게 하세요."
+  ],
+  "영어·수학": [
+   "왜 그 답을 골랐나요?",
+   "영어 답 옆에는 근거가 된 문장을, 수학 식 옆에는 그 식에 쓴 조건을 적어 보세요. 답을 맞힌 문제 중 이 칸이 빈 것부터 다시 확인하세요."
+  ],
+  "/영수/": [
+   "두 묶음으로 나누는 복습",
+   "영어에서는 뜻을 알지만 문장에 쓰지 못한 표현을, 수학에서는 공식을 알지만 식을 세우지 못한 문제를 고르세요. 한 가지씩 설명해 보고 더 오래 머뭇거린 과목부터 연습하세요."
+  ],
+  "초등": [
+   "도움을 줄이는 연습",
+   "글을 읽고 ‘찾을 것’에 밑줄을 치게 하세요. 다음 문제에서는 밑줄 없이 같은 말을 자기 말로 다시 할 수 있는지 기다려 보세요."
+  ],
+  "중등": [
+   "첫 실수 찾기",
+   "틀린 문장이나 풀이에서 고쳐야 할 곳을 한 군데만 표시해 보세요. 그 뒤의 답까지 스스로 고칠 수 있는지 보면 어느 단계에서 설명이 필요한지 알 수 있습니다."
+  ],
+  "고등": [
+   "시간이 걸린 이유",
+   "다시 푸는 동안 처음 멈춘 곳에 표시하세요. 개념이 떠오르지 않은 경우는 정의를 적고, 풀이가 길어진 경우는 생략해도 되는 계산 한 줄을 찾아보세요."
+  ]
+ },
+ "reading": []
+}
